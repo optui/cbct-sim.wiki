@@ -1,3 +1,5 @@
+Before you begin, make sure you've read [Prerequisites](./Prerequisites).
+
 You can get started with **ProjeCT** in two main ways:
 
 ## 1. Docker Setup (Recommended)
