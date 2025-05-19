@@ -1,5 +1,3 @@
-# Prerequisites
-
 Choose one of the following options below before you begin setting up **ProjeCT**.
 
 ## Option 1: Docker Setup (recommended)
