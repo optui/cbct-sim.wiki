@@ -1,5 +1,3 @@
-# Setup
-
 You can get started with **ProjeCT** in two main ways:
 
 ## 1. Docker Setup (Recommended)
