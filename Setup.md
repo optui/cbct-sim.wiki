@@ -24,7 +24,6 @@ You can get started with **ProjeCT** in two main ways:
 
 ## 2. Manual Setup
 
-Follow these for a full manual development environment:
+Follow for a full manual development environment:
 
-- [Backend Setup](./Backend-Setup)
-- [Frontend Setup](./Frontend-Setup)
+- [Manual Setup](./Manual-Setup)
