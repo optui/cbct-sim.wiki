@@ -59,10 +59,10 @@
    npm install
    ```
 
-2. **Serve the application**
+2. **Build the application**
 
    ```bash
-   ng serve
+   ng build --output-path=../backend/app/dist
    ```
 
 3. **Open in browser**
