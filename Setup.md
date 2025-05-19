@@ -2,28 +2,31 @@ Before you begin, make sure you've read [Prerequisites](./Prerequisites).
 
 You can get started with **ProjeCT** in two main ways:
 
-## 1. Docker Setup (Recommended)
+## 1. Docker Compose Setup (Recommended)
 
-1. **Build the image**
+Build and start both backend and frontend in one step:
 
-    ```bash
-    docker build -t project-dev .
-    ```
+```bash
+docker-compose up --build
+````
 
-2. **Run the container**
+* **Backend** will be available at `http://localhost:8000`
+* **Frontend** will be available at `http://localhost:4200` (with `/api` requests automatically proxied to the backend)
 
-    ```bash
-    docker run -p 8000:8000 -p 4200:4200 project-dev
-    ```
+To tear everything down:
 
-3. **Shell access for debugging**
+```bash
+docker-compose down
+```
 
-    ```bash
-    docker run -it --entrypoint /bin/bash project-dev
-    ```
+**Shell access for debugging**
+
+```bash
+docker-compose run --service-ports backend /bin/bash
+```
 
 ## 2. Manual Setup
 
 Follow for a full manual development environment:
 
-- [Manual Setup](./Manual-Setup)
+* [Manual Setup](./Manual-Setup)
