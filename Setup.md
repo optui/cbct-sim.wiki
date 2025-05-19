@@ -7,7 +7,7 @@ You can get started with **ProjeCT** in two main ways:
 Build and start both backend and frontend in one step:
 
 ```bash
-docker-compose up --build
+docker compose up --build
 ````
 
 * **Backend** will be available at `http://localhost:8000`
@@ -16,13 +16,13 @@ docker-compose up --build
 To tear everything down:
 
 ```bash
-docker-compose down
+docker compose down
 ```
 
 **Shell access for debugging**
 
 ```bash
-docker-compose run --service-ports backend /bin/bash
+docker compose run --service-ports backend /bin/bash
 ```
 
 ## 2. Manual Setup
