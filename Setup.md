@@ -4,6 +4,8 @@ You can get started with **ProjeCT** in two main ways:
 
 ## 1. Docker Compose Setup (Recommended)
 
+> **Warning**: simulation visualization / viewing does not work on this setup
+
 **First run** (or after changing Dockerfile/dependencies):
 
   > **Warning**: setup will take at least 20 minutes or more, with an average of <50 Mbps internet bandwidth
