@@ -4,25 +4,25 @@ You can get started with **ProjeCT** in two main ways:
 
 ## 1. Docker Compose Setup (Recommended)
 
-> **First run** (or after changing Dockerfile/dependencies):
->
-> ```bash
-> # enable BuildKit for faster caching
-> export DOCKER_BUILDKIT=1
-> docker compose up --build
-> ```
->
+**First run** (or after changing Dockerfile/dependencies):
+
+  ```bash
+  # enable BuildKit for faster caching
+  export DOCKER_BUILDKIT=1
+  docker compose up --build
+  ```
+
 > **Subsequent runs** (no rebuild needed unless you’ve changed Dockerfile or deps):
->
-> ```bash
-> docker compose up
-> ```
->
-> **Stop services**:
->
-> ```bash
-> docker compose down
-> ```
+
+  ```bash
+  docker compose up
+  ```
+
+  **Stop services**:
+
+  ```bash
+  docker compose down
+  ```
 
 * **Backend** → [http://localhost:8000/](http://localhost:8000)
 * **Frontend** → [http://localhost:4200/](http://localhost:4200) (with `/api` automatically proxied to the backend)
