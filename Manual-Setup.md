@@ -51,7 +51,7 @@
 2. **Serve the application**
 
    ```bash
-   ng serve
+   ng start
    ```
 
 3. **Open in browser**
