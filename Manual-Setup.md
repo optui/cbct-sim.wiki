@@ -19,6 +19,10 @@
 
    ProjeCT relies on LLNL’s LEAP library. Follow the [LEAP installation guide](https://github.com/LLNL/LEAP/wiki) to install and build prerequisites.
 
+   ```bash
+   git clone https://github.com/LLNL/LEAP.git
+   ```
+
 4. **Run the backend**
 
    ```bash
