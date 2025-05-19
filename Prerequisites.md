@@ -1,4 +1,4 @@
-Choose one of the following options below before you begin setting up **ProjeCT**.
+Choose one of the following options below before [setting up](./Setup) **ProjeCT**.
 
 ## Option 1: Docker Setup (recommended)
 
