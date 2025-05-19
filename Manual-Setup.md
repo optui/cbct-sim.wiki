@@ -24,6 +24,12 @@
    cd LEAP
    ```
 
+   ```bash
+   mv setup.py setup_torch.py
+   mv setup_ctype.py setup.py
+   pip install .
+   ```
+
 4. **Run the backend**
 
    ```bash
