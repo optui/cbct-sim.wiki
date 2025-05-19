@@ -7,13 +7,20 @@
 
 ## Backend Setup
 
-1. **Copy environment template**
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/optui/ProjeCT.git
+   cd ProjeCT
+   ```
+
+2. **Copy environment template**
 
    ```bash
    cp backend/.env.example backend/.env
    ```
 
-2. **Create and activate a virtual environment**
+3. **Create and activate a virtual environment**
 
    ```bash
    cd backend
@@ -22,9 +29,9 @@
    pip install -e .
    ```
 
-3. **Install LEAP**
+4. **Install LEAP**
 
-   ProjeCT relies on LLNL’s LEAP library. Follow the [LEAP installation guide](https://github.com/LLNL/LEAP/wiki) to install and build prerequisites.
+   ProjeCT relies on LLNL’s LEAP library. Check the [LEAP installation guide](https://github.com/LLNL/LEAP/wiki).
 
    ```bash
    git clone https://github.com/LLNL/LEAP.git
@@ -37,7 +44,7 @@
    pip install .
    ```
 
-4. **Run the backend**
+5. **Run the backend**
 
    ```bash
    chmod +x scripts/run.sh
@@ -46,7 +53,7 @@
 
    > On first run, GATE 10 datasets (\~11 GB) download automatically.
 
-5. **View API documentation**
+6. **View API documentation**
 
    * Swagger UI: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
    * ReDoc:     [http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)
