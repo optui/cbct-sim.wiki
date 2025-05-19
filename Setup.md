@@ -9,8 +9,6 @@ You can get started with **ProjeCT** in two main ways:
   > **Warning**: setup will take at least 20 minutes or more, with an average of <50 Mbps internet bandwidth
 
   ```bash
-  # optionally enabled BuildKit for faster caching
-  export DOCKER_BUILDKIT=1
   docker compose up --build
   ```
 
