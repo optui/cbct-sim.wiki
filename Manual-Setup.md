@@ -1,3 +1,10 @@
+## Prerequisities
+
+* **Python** 3.10+
+* **Node.js** v22.15.0 or newer
+* **cmake** v3.23 or newer
+* **CUDA Toolkit** 11.7 or newer
+
 ## Backend Setup
 
 1. **Copy environment template**
@@ -44,12 +51,6 @@
    * Swagger UI: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
    * ReDoc:     [http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)
 
-6. **Return to project root**
-
-   ```bash
-   cd ../..
-   ```
-
 ## Frontend Setup
 
 1. **Install dependencies**
@@ -62,7 +63,7 @@
 2. **Build the application**
 
    ```bash
-   ng build --output-path=../backend/app/dist
+   ng serve
    ```
 
 3. **Open in browser**
