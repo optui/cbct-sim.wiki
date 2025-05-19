@@ -62,7 +62,7 @@
 2. **Serve the application**
 
    ```bash
-   npm run start
+   ng serve
    ```
 
 3. **Open in browser**
