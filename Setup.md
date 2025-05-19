@@ -7,7 +7,7 @@ You can get started with **ProjeCT** in two main ways:
 **First run** (or after changing Dockerfile/dependencies):
 
   ```bash
-  # enable BuildKit for faster caching
+  # optionally enabled BuildKit for faster caching
   export DOCKER_BUILDKIT=1
   docker compose up --build
   ```
