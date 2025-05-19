@@ -60,7 +60,7 @@
    npm install
    ```
 
-2. **Build the application**
+2. **Run the frontend**
 
    ```bash
    ng serve
