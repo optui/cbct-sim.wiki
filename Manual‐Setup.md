@@ -1,6 +1,4 @@
-### Manual Setup (without Docker)
-
-#### Backend Setup
+## Backend Setup
 
 1. **Copy environment template**
 
@@ -41,7 +39,7 @@
    cd ../..
    ```
 
-#### Frontend Setup
+## Frontend Setup
 
 1. **Install dependencies**
 
