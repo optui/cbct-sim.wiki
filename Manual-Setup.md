@@ -21,6 +21,7 @@
 
    ```bash
    git clone https://github.com/LLNL/LEAP.git
+   cd LEAP
    ```
 
 4. **Run the backend**
