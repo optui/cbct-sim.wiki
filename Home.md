@@ -1,3 +1,5 @@
 Welcome to the **ProjeCT** Wiki!
 
-Here you'll find setup instructions.
+- [Prerequisites](Prerequisites)
+- [Setup](Setup)
+- [Manual Setup](Manual-Setup)
