@@ -27,13 +27,6 @@ You can get started with **ProjeCT** in two main ways:
 * **Backend** → [http://localhost:8000/](http://localhost:8000)
 * **Frontend** → [http://localhost:4200/](http://localhost:4200) (with `/api` automatically proxied to the backend)
 
-**Shell access for debugging**
-To open a shell inside the backend container (with your code bind-mounted for live-reload), run:
-
-```bash
-docker compose run --service-ports backend /bin/bash
-```
-
 ## 2. Manual Setup
 
 If you prefer to install and run everything on your host machine:
