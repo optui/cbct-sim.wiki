@@ -2,6 +2,7 @@
 
 * **Python** 3.10+
 * **Node.js** v22.15.0 or newer
+* **Angular** v19 or newer
 * **cmake** v3.23 or newer
 * **CUDA Toolkit** 11.7 or newer
 
