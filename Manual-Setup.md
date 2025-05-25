@@ -48,7 +48,7 @@
    scripts/run.sh
    ```
    
-   > On first run, GATE 10 datasets (~11 GB) download automatically.
+   > :warning: On first run, GATE 10 datasets (~11 GB) download automatically.
 
 6. **View API documentation**
    * Swagger UI: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
