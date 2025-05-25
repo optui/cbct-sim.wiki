@@ -29,7 +29,7 @@
 
 4. **Install LEAP**
    
-   ProjeCT relies on LLNL's LEAP library. Check the [[LEAP installation guide](https://github.com/LLNL/LEAP/wiki)](https://github.com/LLNL/LEAP/wiki).
+   ProjeCT relies on LLNL's LEAP library. Check the [LEAP installation guide](https://github.com/LLNL/LEAP/wiki).
    
    ```bash
    git clone https://github.com/LLNL/LEAP.git
